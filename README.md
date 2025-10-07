@@ -1,8 +1,8 @@
-Digital Portfolio
+## Digital Portfolio
 
 Welcome to my digital portfolio repository! This project is a personal showcase of my skills, projects, and contact information, designed to provide an engaging and interactive experience for potential employers, collaborators, and visitors.
 
-🔍 Project Overview
+## 🔍 Project Overview
 
 This digital portfolio is a one-page website built using:
 
@@ -22,7 +22,7 @@ Projects: Showcasing past work and achievements
 
 Contact: Methods to get in touch
 
-🖥️ Features
+## 🖥️ Features
 
 Responsive Design: Optimized for both desktop and mobile devices
 
